@@ -1,0 +1,118 @@
+\section{Practical Guidelines and Visual Checklist}\label{sec:guidelines}
+
+Turning writing principles into consistent results requires simple rules that students can apply under tight project deadlines. This section distills the strategies from Sections~3--5 into common pitfalls to avoid, habits for collaborative team writing, and a visual pre-submission checklist (Fig.~\ref{fig:checklist}) designed for a quick quality check before handing in a technical report.
+
+\subsection{Common Mistakes and Practical Fixes}\label{subsec:mistakes}
+
+Even when students understand the structure of a technical report, several recurring habits reduce clarity and waste time. Table-free and easy to scan, the six fixes below address the most frequent issues:
+
+\begin{itemize}
+    \item[-] \textbf{Writing in reading order at the last minute:} Starting from the first sentence of the Introduction often leads to writer's block and weak alignment with the final results. \textit{Fix:} Define the target reader and one-sentence takeaway first, assemble the key figures and tables, and draft outward from the evidence~\cite{zelner2022, drake2025}.
+    \item[-] \textbf{Editing grammar while the structure is still shifting:} Fixing word choice and punctuation during an early draft wastes effort when whole paragraphs are later cut or moved. \textit{Fix:} Complete macro-level revision (section flow, argument logic, and coverage) before running a micro-level editing pass~\cite{jourdan2023}.
+    \item[-] \textbf{Repeating raw table numbers in the text:} Copying every value from a table into prose makes the Results section tedious and obscures the main finding. \textit{Fix:} Use text to highlight trends, comparisons, and notable exceptions, and direct the reader to the corresponding table or figure~\cite{shankar2022}.
+    \item[-] \textbf{Making vague or unsupported claims:} Broad statements such as ``the system performs very well'' weaken technical credibility. \textit{Fix:} Pair every claim with concrete evidence---a measurement, visual, or citation---and replace filler phrases with precise technical terms~\cite{apoorv2025}.
+    \item[-] \textbf{Relying blindly on writing assistants:} Automated grammar and rewriting tools catch surface typos effectively, but they can misread paragraph-level context or distort domain terminology. \textit{Fix:} Treat automated suggestions as hints and verify every change against the technical meaning~\cite{jourdan2023}.
+    \item[-] \textbf{Skipping the final layout and PDF inspection:} Small visual flaws---such as undefined abbreviations, broken cross-references, or numbers separated from their units across line breaks---distract evaluators. \textit{Fix:} Use automated references, bind numbers to units with non-breaking spaces (e.g., \texttt{10\textasciitilde ms}), and inspect the exported PDF page by page~\cite{ehrhart2021}.
+\end{itemize}
+
+\subsection{Practical Rules for Collaborative Team Writing}\label{subsec:teamwork}
+
+Course reports are usually written by groups of three to five students working in parallel. Without shared rules, merged drafts often read like separate essays stitched together. Four lightweight practices keep a team report cohesive:
+
+\begin{itemize}
+    \item[-] \textbf{Lock the outline and terminology before splitting files:} Agree on the core takeaway, section boundaries, page budgets, and standard abbreviations before anyone writes full paragraphs~\cite{zelner2022, ehrhart2021}.
+    \item[-] \textbf{Work inside one shared template and bibliography:} Keeping a single LaTeX template and one \texttt{.bib} file ensures uniform margins, heading levels, and IEEE citation formatting across all sections~\cite{ehrhart2021}.
+    \item[-] \textbf{Swap drafts for peer review:} Have each member review at least one teammate's section from a critical reader's perspective to expose hidden assumptions, missing links, and redundant content~\cite{apoorv2025, jourdan2023}.
+    \item[-] \textbf{Assign one integration pass before submission:} Designate one member to read the compiled PDF from start to finish to unify tone, check the 10-page target, and confirm that every figure, table, and citation resolves cleanly~\cite{ehrhart2021}.
+\end{itemize}
+
+\subsection{Pre-Submission Visual Checklist}\label{subsec:checklist}
+
+Before exporting the final PDF, individuals and project teams should run through the four-phase visual checklist in Fig.~\ref{fig:checklist}. Each box groups verifiable checks so that structural, analytical, and formatting issues are caught in the right order.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}[t]{0.485\textwidth}
+        \begin{tcolorbox}[
+            colback=blue!4!white,
+            colframe=blue!55!black,
+            title={\textbf{1. Planning \& Outlining}},
+            fonttitle=\small\bfseries,
+            boxrule=0.7pt,
+            arc=2pt,
+            left=5pt, right=5pt, top=4pt, bottom=4pt,
+            height=4.7cm
+        ]
+        \small
+        \setlength{\parskip}{3pt}
+        $\square$ Target reader and report goal are clearly defined.\\
+        $\square$ One-sentence core takeaway guides every section.\\
+        $\square$ Key figures/tables are chosen before full drafting.\\
+        $\square$ Sentence-level outline and team page budgets are locked.
+        \end{tcolorbox}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.485\textwidth}
+        \begin{tcolorbox}[
+            colback=teal!5!white,
+            colframe=teal!60!black,
+            title={\textbf{2. Drafting \& Evidence}},
+            fonttitle=\small\bfseries,
+            boxrule=0.7pt,
+            arc=2pt,
+            left=5pt, right=5pt, top=4pt, bottom=4pt,
+            height=4.7cm
+        ]
+        \small
+        \setlength{\parskip}{3pt}
+        $\square$ Sections follow logical IMRaD / funnel structure.\\
+        $\square$ Every major claim is backed by data, visuals, or citations.\\
+        $\square$ All figures and tables are referenced and explained in text.\\
+        $\square$ Writing is paraphrased in the team's own words (no plagiarism).
+        \end{tcolorbox}
+    \end{minipage}
+
+    \vspace{0.3cm}
+
+    \begin{minipage}[t]{0.485\textwidth}
+        \begin{tcolorbox}[
+            colback=orange!5!white,
+            colframe=orange!70!black,
+            title={\textbf{3. Revising \& Clarity}},
+            fonttitle=\small\bfseries,
+            boxrule=0.7pt,
+            arc=2pt,
+            left=5pt, right=5pt, top=4pt, bottom=4pt,
+            height=4.9cm
+        ]
+        \small
+        \setlength{\parskip}{3pt}
+        $\square$ Macro-revision (structure \& flow) done before grammar fixes.\\
+        $\square$ Wordy sentences and vague filler phrases are trimmed.\\
+        $\square$ Tone and terminology stay consistent across members.\\
+        $\square$ Draft was reviewed from an external reader's perspective.
+        \end{tcolorbox}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.485\textwidth}
+        \begin{tcolorbox}[
+            colback=violet!4!white,
+            colframe=violet!55!black,
+            title={\textbf{4. Formatting \& IEEE Check}},
+            fonttitle=\small\bfseries,
+            boxrule=0.7pt,
+            arc=2pt,
+            left=5pt, right=5pt, top=4pt, bottom=4pt,
+            height=4.9cm
+        ]
+        \small
+        \setlength{\parskip}{3pt}
+        $\square$ A4 layout, cover task table, and 10-page target verified.\\
+        $\square$ All in-text citations and bibliography follow IEEE style.\\
+        $\square$ Abbreviations are defined on first use; units stay with numbers.\\
+        $\square$ Final PDF checked page by page (no \texttt{[?]} or overflow).
+        \end{tcolorbox}
+    \end{minipage}
+    \caption{Pre-submission visual checklist organizing key quality checks across the four phases of technical report writing~\cite{zelner2022, drake2025, shankar2022, jourdan2023, ehrhart2021, apoorv2025}.}
+    \label{fig:checklist}
+\end{figure}
