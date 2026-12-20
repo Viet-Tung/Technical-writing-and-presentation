@@ -10,54 +10,16 @@
 \usepackage{amssymb}
 \usepackage{tcolorbox}
 \usepackage{cite}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc}
 \usepackage[hidelinks]{hyperref}
 
 \graphicspath{{figures/}}
 
 \begin{document}
 
-% ==================== ADDITIONAL COVER PAGE ====================
-\begin{titlepage}
-    \centering
-    \vspace*{1cm}
-    {\Large \textbf{TECHNICAL WRITING GROUP REPORT} \par}
-    \vspace{1.2cm}
-    {\huge \textbf{Group 2: Writing Process for a Technical Report} \par}
-    \vspace{0.8cm}
-    {\large \textit{Planning, Drafting, and Revising Strategies for Effective Technical Communication} \par}
-    \vspace{1.5cm}
-
-    \textbf{Group Members:} \\
-    1. Le Phuoc Minh Quan -- ID: 202416324 \\
-    2. [Member 2 Name] -- ID: [MSSV] \\
-        3. [Member 3 Name] -- ID: [MSSV] \\
-    4. [Member 4 Name] -- ID: [MSSV] \\
-    5. Nguyen Viet Tung -- ID: [MSSV] \\
-    \vspace{1.2cm}
-
-    \textbf{Task Assignment}
-    \vspace{0.3cm}
-
-    \renewcommand{\arraystretch}{1.35}
-    \begin{tabularx}{\textwidth}{|l|l|X|c|}
-        \hline
-        \textbf{Member} & \textbf{Assigned Sections} & \textbf{Key Deliverables} & \textbf{Target} \\
-        \hline
-        Member 1 & Cover Page, Sec 1 \& Sec 2 & Report overview, literature synthesis (Anchor + 5 papers) & $\sim$1.5 pp. \\
-        \hline
-        Member 2 & Sec 3 (Main Point 1) & Planning \& outlining + \textbf{01 Flowchart/Diagram} & $\sim$2.0 pp. \\
-        \hline
-        Member 3 & Sec 4 (Main Point 2) & Drafting the main body + \textbf{01 Comparison Table} & $\sim$2.0 pp. \\
-        \hline
-        Member 4 & Sec 5 (Main Point 3) & Revising, self-review, clarity \& conciseness & $\sim$2.0 pp. \\
-        \hline
-        Member 5 & Sec 6, Sec 7 \& References & Practical lessons, \textbf{01 Visual Checklist}, conclusion, IEEE bib & $\sim$2.5 pp. \\
-        \hline
-    \end{tabularx}
-
-    \vfill
-    {\large Submission Date: December 20, 2026 \par}
-\end{titlepage}
+% ==================== COVER PAGES (HUST STYLE + TASK ASSIGNMENT) ====================
+\input{Bia}
 
 % Bắt đầu đếm trang nội dung chính từ trang 1 (mục tiêu 10 trang)
 \setcounter{page}{1}

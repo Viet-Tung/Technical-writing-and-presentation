@@ -1,0 +1,86 @@
+% =====================================================================
+% Section 4 - Main Point 2: Drafting the Main Body
+% Author: Member 3
+% Sources: Anchor [zelner2022], Paper 1 [drake2025], Paper 2 [shankar2022], Paper 5 [apoorv2025]
+% Required packages in main.tex: booktabs, tabularx
+% =====================================================================
+
+\section{Drafting the Main Body}
+\label{sec:drafting}
+
+Once the sentence-level outline and storyboard are locked, the writing process shifts from planning to content generation. The primary objective of the drafting stage is to translate topic sentences and planned visuals into complete, evidence-backed paragraphs without slowing down to polish grammar or micro-level phrasing~\cite{zelner2022}. For student teams, adopting a non-linear drafting order and organizing prose around standard technical conventions prevents writer's block and keeps every section tightly aligned with the core message~\cite{zelner2022, drake2025}.
+
+\subsection{Backward Drafting vs. Linear Drafting}
+\label{subsec:backward-drafting}
+
+Most inexperienced writers draft a technical report sequentially from the first sentence of the Introduction to the final line of the Discussion. Although linear drafting mirrors the order in which a reader consumes the document, it creates friction for the author: explaining background motivation and framing hypotheses before the exact results and visuals are written often leads to vague promises and mid-draft rewrites~\cite{zelner2022}.
+
+To eliminate this bottleneck, Zelner et~al. recommend \textbf{backward drafting}, a workflow that builds the manuscript outward from its concrete findings~\cite{zelner2022, drake2025}:
+\begin{enumerate}
+    \item \textbf{Results and Visuals First:} Assemble the finalized figures and tables in storyline order, then write the Results prose directly around what each visual demonstrates~\cite{zelner2022}.
+    \item \textbf{Methods Second:} Document the exact experimental setup, datasets, and analytical procedures needed to produce those specific results~\cite{zelner2022, shankar2022}.
+    \item \textbf{Introduction Third:} Now that the exact contribution is fixed, write the Introduction to frame the problem and lead naturally into the completed Methods and Results~\cite{zelner2022, drake2025}.
+    \item \textbf{Discussion and Conclusion Last:} Interpret what the findings mean, compare them with prior work, state limitations, and close with the main takeaway~\cite{drake2025, shankar2022}.
+\end{enumerate}
+
+Table~\ref{tab:drafting-comparison} contrasts traditional linear drafting with the backward drafting workflow across key practical dimensions for student engineering reports.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison between traditional linear drafting and backward drafting in technical report writing~\cite{zelner2022, drake2025, shankar2022}.}
+\label{tab:drafting-comparison}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{>{\bfseries\raggedright\arraybackslash}p{2.8cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Dimension} & \textbf{Linear Drafting (Reading Order)} & \textbf{Backward Drafting (Evidence Order)} \\
+\midrule
+Drafting Sequence & Introduction $\rightarrow$ Methods $\rightarrow$ Results $\rightarrow$ Discussion. & Visuals \& Results $\rightarrow$ Methods $\rightarrow$ Introduction $\rightarrow$ Discussion. \\
+\addlinespace[4pt]
+Starting Anchor & Opens with broad background literature before technical findings are fully articulated. & Starts from finalized figures, tables, and the one-sentence core takeaway. \\
+\addlinespace[4pt]
+Writer's Block Risk & High; staring at a blank Introduction stalls progress when the narrative arc is still fluid. & Low; describing concrete plots and numbers provides immediate momentum. \\
+\addlinespace[4pt]
+Cross-Section Alignment & Weak; early background claims frequently drift away from the actual experimental outcomes. & Strong; the Introduction is tailored specifically to set up the already-written Results. \\
+\addlinespace[4pt]
+Team Parallelization & Difficult; downstream writers must wait for upstream sections to stabilize. & High; members can draft individual Result/Method blocks independently around shared visuals. \\
+\addlinespace[4pt]
+Rework Overhead & High; shifting a key finding requires rewriting the Introduction and framing paragraphs. & Minimal; structural adjustments happen on the storyboard before full prose is drafted. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Structuring Content with the IMRaD Framework}
+\label{subsec:imrad-structure}
+
+Regardless of the order in which sections are drafted, the final report must present technical work in a predictable structure. Most engineering and scientific reports follow the \textbf{IMRaD} format---Introduction, Methods, Results, and Discussion---which acts as an hourglass or double-funnel guiding the reader from broad context to specific evidence and back to wider implications~\cite{shankar2022}:
+
+\begin{itemize}
+    \item \textbf{Introduction (Top Funnel --- Broad to Narrow):} Moves in three steps from general domain context, to the specific technical gap or problem, and finally to the report's objective and main contribution~\cite{shankar2022, drake2025}. Every background citation should justify why the current problem needs solving rather than serve as an exhaustive literature dump~\cite{drake2025}.
+    \item \textbf{Methods (Reproducibility Core):} Describes the system architecture, experimental environment, inputs, and evaluation metrics in chronological or logical order~\cite{shankar2022}. A practical rule is to include enough detail---such as software versions, hyperparameters, and sample sizes---that another student team could replicate the experiment without guessing~\cite{shankar2022}.
+    \item \textbf{Results (Objective Evidence):} Presents experimental outcomes neutrally without interpretation or speculation~\cite{shankar2022}. Every procedure described in the Methods should map cleanly to a corresponding outcome in the Results, maintaining a strict one-to-one correspondence between what was done and what was observed~\cite{shankar2022}.
+    \item \textbf{Discussion (Bottom Funnel --- Narrow to Broad):} Reverses the Introduction funnel by opening with a direct answer to the core problem, explaining \textit{why} the results occurred, comparing performance against baselines, acknowledging limitations, and stating practical implications~\cite{shankar2022, drake2025}.
+\end{itemize}
+
+\subsection{Building Logical Flow: Claim, Evidence, and Explanation}
+\label{subsec:logical-flow}
+
+A well-organized section can still fail if individual paragraphs read like disconnected lists of facts. To maintain smooth logical flow from sentence to sentence, each analytical paragraph should follow the \textbf{Claim--Evidence--Explanation} pattern~\cite{apoorv2025, drake2025}:
+
+\begin{enumerate}
+    \item \textbf{Claim (Topic Sentence):} Open the paragraph with one direct statement expressing the takeaway or comparison the reader should grasp~\cite{drake2025}.
+    \item \textbf{Evidence (Data or Citation):} Immediately support that claim with quantitative measurements, experimental observations, or peer-reviewed references~\cite{apoorv2025}.
+    \item \textbf{Explanation (Technical Reasoning):} Clarify how the evidence supports the claim and why the observed behavior makes technical sense within the system~\cite{apoorv2025}.
+\end{enumerate}
+
+\paragraph{Integrating Prose, Tables, and Figures.} When presenting quantitative evidence, prose and visuals should complement rather than duplicate each other~\cite{shankar2022}. Avoid reciting every cell of a table inside the text; instead, direct the reader to the visual, highlight the primary trend or performance gain, and note any critical anomalies~\cite{shankar2022}. For example, rather than listing ten latency values in a sentence, state: \textit{``As shown in Table~2, enabling query caching reduced median latency by 40\% under peak load, whereas write-heavy workloads saw less than a 5\% difference.''}
+
+\subsection{Drafting Habits to Build and Recover Momentum}
+\label{subsec:drafting-habits}
+
+Even with a clear outline, technical writers frequently stall when searching for exact wording or missing numbers mid-sentence. Three lightweight drafting habits protect momentum during first-draft sprints:
+
+\begin{itemize}
+    \item \textbf{Use Inline Placeholders Instead of Stopping:} If a citation key, exact metric, or transitional phrase is not immediately at hand, insert a bracketed marker such as \texttt{[CITE]} or \texttt{[CHECK VALUE]} and continue writing~\cite{zelner2022}. Stopping to look up references breaks cognitive flow and turns a 30-minute drafting block into an hour of browsing.
+    \item \textbf{Draft in Timed Focus Blocks:} Pair short, distraction-free writing intervals (such as 25-minute Pomodoro sprints) with brief breaks to sustain concentration on dense technical explanations~\cite{apoorv2025}. Setting a modest micro-goal---such as drafting two paragraphs around a single figure---lowers resistance to starting.
+    \item \textbf{Keep Drafts Rough Until Section Completion:} Resist the urge to rewrite sentences while generating new content~\cite{zelner2022}. Once all IMRaD sections exist as complete, evidence-backed text, the manuscript is ready for the structured revision and editing passes detailed in Section~\ref{sec:revising}.
+\end{itemize}

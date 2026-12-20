@@ -1,0 +1,89 @@
+% ==================== MAIN COVER PAGE (HUST STYLE) ====================
+\begin{titlepage}
+    \thispagestyle{empty}
+
+    % Khung viền đôi chuẩn bìa HUST
+    \begin{tikzpicture}[remember picture, overlay]
+        \draw[line width=1.6pt]
+            ($(current page.north west) + (1.6cm,-1.6cm)$)
+            rectangle
+            ($(current page.south east) + (-1.6cm,1.6cm)$);
+        \draw[line width=0.5pt]
+            ($(current page.north west) + (1.75cm,-1.75cm)$)
+            rectangle
+            ($(current page.south east) + (-1.75cm,1.75cm)$);
+    \end{tikzpicture}
+
+    \begin{center}
+        \vspace*{0.5cm}
+        {\large \textbf{HANOI UNIVERSITY OF SCIENCE AND TECHNOLOGY} \par}
+        \vspace{0.2cm}
+        {\normalsize \textbf{SCHOOL OF INFORMATION AND COMMUNICATIONS TECHNOLOGY} \par}
+
+        \vspace{2.2cm}
+
+        {\huge \textbf{TECHNICAL WRITING GROUP REPORT} \par}
+        \vspace{0.9cm}
+        {\Large \textbf{Group 2: Writing Process for a Technical Report} \par}
+
+        \vspace{1.8cm}
+
+        \renewcommand{\arraystretch}{1.4}
+        \begin{tabular}{l l}
+            \textbf{Instructor:} & Dr. Nguyen Thi Lan \\
+            \textbf{Course:}     & Technical Writing and Presentation \\
+            \textbf{Program:}    & Computer Science \\
+            \textbf{School:}     & School of Information and Communications Technology \\
+        \end{tabular}
+
+        \vspace{1.6cm}
+
+        {\large \textbf{Group Members} \par}
+        \vspace{0.4cm}
+        \renewcommand{\arraystretch}{1.3}
+        \begin{tabular}{r l l}
+            1. & Le Phuoc Minh Quan & -- ID: 202416324 \\
+            2. & Vu Duc Trong       & -- ID: 20235234 \\
+            3. & Tran Tien Dat      & -- ID: 202416156 \\
+            4. & Tran Tuan Anh      & -- ID: 202416114 \\
+            5. & Nguyen Viet Tung   & -- ID: 202416394 \\
+        \end{tabular}
+
+        \vfill
+        {\large \textbf{Ha Noi, 12/2026} \par}
+        \vspace*{0.4cm}
+    \end{center}
+\end{titlepage}
+
+% ==================== ADDITIONAL COVER PAGE (TASK ASSIGNMENT) ====================
+\begin{titlepage}
+    \thispagestyle{empty}
+    \begin{center}
+        \vspace*{1.0cm}
+        {\LARGE \textbf{GROUP TASK ASSIGNMENT} \par}
+        \vspace{0.6cm}
+        {\large \textbf{Topic:} Group 2 -- Writing Process for a Technical Report \par}
+        \vspace{1.2cm}
+
+        \renewcommand{\arraystretch}{1.4}
+        \begin{tabularx}{\textwidth}{|l|l|>{\raggedright\arraybackslash}X|c|}
+            \hline
+            \textbf{Member} & \textbf{Assigned Sections} & \textbf{Key Deliverables} & \textbf{Target} \\
+            \hline
+            Member 1 & Cover Page, Sec 1 \& Sec 2 & Report overview, abstract, literature synthesis & $\sim$1.5 pp. \\
+            \hline
+            Member 2 & Sec 3 (Main Point 1) & Planning \& outlining & $\sim$2.0 pp. \\
+            \hline
+            Member 3 & Sec 4 (Main Point 2) & Drafting the main body & $\sim$2.0 pp. \\
+            \hline
+            Member 4 & Sec 5 (Main Point 3) & Revising, self-review, clarity \& conciseness & $\sim$2.0 pp. \\
+            \hline
+            Member 5 & Sec 6, Sec 7 \& References & Practical lessons, conclusion, IEEE bib & $\sim$2.5 pp. \\
+            \hline
+        \end{tabularx}
+
+        \vfill
+        {\large \textbf{Ha Noi, 12/2026} \par}
+        \vspace*{0.5cm}
+    \end{center}
+\end{titlepage}

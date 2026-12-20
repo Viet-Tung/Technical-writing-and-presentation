@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage{tcolorbox}
+\usepackage{cite}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+
+\begin{document}
+
+% Đặt lại bộ đếm để giữ đúng số mục 6 và 7
+\setcounter{section}{5}
+
+\input{sections/sec6_guidelines}
+\input{sections/sec7_conclusion}
+
+% ==================== REFERENCES (IEEE) ====================
+% (Nếu công cụ check AI không tự lọc mục References, có thể comment 2 dòng dưới)
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

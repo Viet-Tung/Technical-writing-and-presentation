@@ -1,0 +1,94 @@
+% =====================================================================
+% Section 3 - Main Point 1: Planning and Outlining
+% Author: Member 2
+% Sources: Anchor [zelner2022backward], Paper 1 [drake2025fifteen]
+% Required packages in main.tex:
+%   \usepackage{tikz}
+%   \usetikzlibrary{shapes.geometric, arrows.meta, positioning}
+% =====================================================================
+
+\section{Planning and Outlining}
+\label{sec:planning}
+
+Many students open an empty file and start typing the introduction, hoping that the structure will appear along the way. This habit of ``waterfalls'' usually produces a report that describes everything that was done but never clearly states why it matters. Zelner et al. propose the opposite strategy: a backward approach that first defines what the paper should achieve and then designs each section to serve that goal~\cite{zelner2022}. Drake and Han went even further and recommended that no paragraph be written until the main point is known~\cite{drake2025}. This section turns both ideas into a practical routine for student reports.
+
+\subsection{Answering the Pre-Writing Questions}
+\label{subsec:prewriting}
+
+Before writing, the author should open a separate, informal document and answer a few high-level questions~\cite{zelner2022}. The answers do not appear in the final report; their role is to make the writer's goals explicit. Adapted to a course report, the four questions are:
+
+\begin{itemize}
+  \item \textbf{Audience:} Who will read the report, and what should they be able to do afterwards? A lecturer grading the work, a teammate taking over the code, and a manager deciding on a budget need very different levels of detail.
+  \item \textbf{Core message:} What is the single most important idea? The anchor paper advises one main idea per paper, because both space and reader attention are limited~\cite{zelner2022}. If two competing ideas appear, the writer should choose one or split the work.
+  \item \textbf{Purpose for the writer:} What should the report demonstrate about its authors, for example a solid grasp of a method or the ability to evaluate a system objectively?
+  \item \textbf{Target format:} Which ``outlet'' constrains the writing? For journal authors this is the venue; for students it is the assignment brief, such as the page limit, required sections, number of figures, and citation style.
+\end{itemize}
+
+\subsection{Fixing the Main Point and the Storyline}
+\label{subsec:storyline}
+
+The core message should next be compressed into one short declarative sentence. Drake and Han treat this sentence as both the working title and the thesis that every later paragraph must support~\cite{drake2025}. For example, a student group might write: ``Caching database queries cut the average response time of our web application by 40\% without extra hardware''. A sentence of this kind is testable; a topic such as a study of caching is not.
+
+With the main point fixed, the writer builds a narrative arc by answering four questions in order: what did we want to learn, why did it matter, what did we do, and what do we now know~\cite{drake2025}. Drawing these answers as a simple flowchart keeps the direction of the report visible to the whole team. At the same time, the planned figures and tables should be placed in the order that tells this story; Zelner et al. describe this as storyboarding the results before writing them~\cite{zelner2022}. Any figure that does not help
+the main point is removed at this stage, when cutting it costs nothing~\cite{drake2025}.
+
+\subsection{Building a Sentence-Level Outline}
+\label{subsec:outline}
+
+A heading-only outline (Introduction, Method, Results) is too coarse to guide drafting. A more useful outline works at the level of sentences and is built from lists~\cite{drake2025}:
+
+\begin{enumerate}
+  \item \textbf{Methods list:} number each step that was performed and attach its reason as a short ``to \ldots'' phrase (e.g., ``To measure latency, we ran 1{,}000 requests with Apache JMeter'').
+  \item \textbf{Results list:} write one observation per line and check that each result traces back to an item in the methods list.
+  \item \textbf{Findings list:} state what each result means and link it to the problem raised in the introduction.
+  \item \textbf{Purpose statements:} write one sentence per planned paragraph that says what the paragraph contributes to the story. These sentences are scaffolding and are deleted later.
+  \item \textbf{Topic sentences:} convert each purpose statement into the opening sentence of its paragraph.
+\end{enumerate}
+
+\paragraph{Example.} For the caching report mentioned in Section~\ref{subsec:storyline}, a Results paragraph can be planned in three lines. ``To measure latency, we sent 1{,}000 requests to the application with and without caching''. The purpose statement reads: ``This paragraph shows that caching reduces response time''. From there, the topic sentence then becomes: ``With caching enabled, the average response time fell from 420\,ms to 250\,ms''. Only the topic sentence survives in the final report; the purpose statement is deleted, and three to six supporting sentences add the evidence, such as the test setup and the variation between runs~\cite{drake2025}.
+
+For each section, the anchor paper also offers guiding questions, such as ``What is the problem?'' and ``What else has been tried?'', which help fill these lists~\cite{zelner2022}. Once every topic sentence is in place, reading them in sequence should reproduce the whole argument in about one page. If a sentence does not support the main point, its paragraph should be cut or rewritten before any drafting begins~\cite{drake2025}. Thus, Figure~\ref{fig:planning-flow} summarizes the complete planning routine.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance = 9mm and 7mm,
+  stepbox/.style = {rectangle, rounded corners=2pt, draw=blue!60!black, fill=blue!6, thick, text width=3.0cm, align=center, minimum height=15mm, font=\footnotesize},
+  check/.style = {diamond, aspect=1.9, draw=orange!70!black, fill=orange!10, thick, align=center, inner sep=0pt, font=\footnotesize},
+  term/.style = {rectangle, rounded corners=6pt, draw=green!45!black, fill=green!10, thick, text width=3.0cm, align=center, minimum height=15mm, font=\footnotesize\bfseries},
+  arr/.style = {-{Stealth[length=2.2mm]}, thick}
+]
+  % Row 1 (left to right)
+  \node[stepbox] (q) {\textbf{1. Pre-writing}\\ audience, message,\\ purpose, format};
+  \node[stepbox, right=of q] (mp) {\textbf{2. Main point}\\ one declarative\\ sentence};
+  \node[stepbox, right=of mp] (arc) {\textbf{3. Narrative arc}\\ learn, why,\\ did, know};
+  \node[stepbox, right=of arc] (fig) {\textbf{4. Storyboard}\\ order figures\\ \& tables};
+  % Row 2 (right to left)
+  \node[stepbox, below=of fig] (ls) {\textbf{5. Lists}\\ methods, results,\\ findings};
+  \node[stepbox, below=of arc] (ts) {\textbf{6. Outline}\\ purpose \& topic\\ sentences};
+  \node[check] at (mp |- ts) (ok) {Supports\\ main\\ point};
+  \node[term]  at (q |- ts) (go) {Start drafting};
+  % Arrows
+  \draw[arr] (q) -- (mp);
+  \draw[arr] (mp) -- (arc);
+  \draw[arr] (arc) -- (fig);
+  \draw[arr] (fig) -- (ls);
+  \draw[arr] (ls) -- (ts);
+  \draw[arr] (ts) -- (ok);
+  \draw[arr] (ok) -- node[above, font=\scriptsize]{Yes} (go);
+  \draw[arr, red!60!black] (ok) -- node[right, font=\scriptsize, align=left]{No: cut or\\ revise items} (mp);
+\end{tikzpicture}
+\caption{Planning and outlining workflow for a technical report, adapted from the backward approach of~\cite{zelner2022} and the step-by-step outlining method of~\cite{drake2025}.}
+\label{fig:planning-flow}
+\end{figure}
+
+\subsection{Practical Tips for Student Teams}
+\label{subsec:planning-tips}
+
+\begin{itemize}
+  \item \textbf{Agree on the main point first:} In a group report, each member should be able to repeat the same one-sentence main point; otherwise, the sections will drift in different directions.
+  \item \textbf{Keep the outline inside the source files:} In a shared LaTeX project, purpose statements can be stored as percent comments at the top of each paragraph, so the plan stays visible during drafting without appearing in the PDF.
+  \item \textbf{Treat the outline as a contract:} Any new idea that appears during drafting must either support the main point or be moved to a ``future work'' note.
+\end{itemize}
+
+Good planning moves the hard decisions to the start, when they are cheapest to change; Section~\ref{sec:drafting} turns this outline into the main body.

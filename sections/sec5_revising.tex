@@ -1,0 +1,72 @@
+\section{Revising and Improving the Technical Report}
+\label{sec:revising}
+
+Completing a first draft is only the midpoint of the technical writing process. Even a well-outlined draft typically contains structural gaps, verbose phrasing, and formatting inconsistencies that obscure the core message. Effective improvement requires treating revision as a deliberate, multi-stage engineering task rather than a hasty final spell-check~\cite{zelner2022, jourdan2023}. This section presents practical guidelines for separating writing stages, conducting objective self-reviews, tightening prose for clarity, and standardizing technical mechanics before submission.
+
+\subsection{Separating Drafting, Revision, and Editing}
+\label{subsec:separating-stages}
+
+One of the most frequent productivity traps in technical writing is attempting to generate ideas and polish sentences simultaneously. Editing prematurely interrupts logical momentum, increases cognitive load, and often leads to writer's block~\cite{zelner2022}. In modern scientific writing workflows, producing a polished document follows an iterative four-stage cycle: \textit{prewriting} $\rightarrow$ \textit{drafting} $\rightarrow$ \textit{revision} $\rightarrow$ \textit{editing}~\cite{jourdan2023}. To maximize both writing speed and report quality, authors must strictly separate the three post-outline stages and execute them in a \textbf{macro-to-micro} order:
+
+\begin{itemize}
+    \item \textbf{Drafting (Content Generation):} Focus solely on translating the outline into complete paragraphs. Leave minor wording issues, awkward transitions, or exact formatting details unresolved so that the technical argument flows uninterrupted~\cite{zelner2022}.
+    \item \textbf{Revision (Macro-Level Restructuring):} Re-evaluate the big picture---argument logic, section balance, alignment with the target audience, and completeness of evidence~\cite{zelner2022, jourdan2023}. At this stage, authors must be willing to reorder sections, rewrite weak explanations, or cut entire paragraphs that do not advance the core message.
+    \item \textbf{Editing and Proofreading (Micro-Level Polishing):} Once the content and structure are stable, refine individual sentences for grammar, conciseness, terminology consistency, citation accuracy, and visual layout~\cite{jourdan2023, ehrhart2021}.
+\end{itemize}
+
+Following this macro-to-micro sequence prevents wasted effort: polishing the wording of a paragraph is unproductive if that paragraph is later deleted during structural revision~\cite{zelner2022, jourdan2023}.
+
+\subsection{Systematic Self-Review Techniques}
+\label{subsec:self-review}
+
+Because authors already know what they \textit{intended} to say, they frequently overlook missing logical steps or ambiguous phrasing when re-reading their own text. Objective self-review requires deliberately creating distance from the draft and inspecting it through structured passes~\cite{apoorv2025, jourdan2023}:
+
+\begin{enumerate}
+    \item \textbf{Allow a Cooling-Off Period:} Step away from the completed draft for several hours---or overnight when schedules permit---before beginning revision. Returning with fresh eyes reduces familiarity bias and makes structural flaws easier to spot~\cite{apoorv2025}.
+    \item \textbf{Adopt a Critical Reviewer's Perspective:} Read the report as a skeptical external evaluator rather than as its author~\cite{apoorv2025}. For each major section, verify three core questions: (i) Is the central claim stated unambiguously? (ii) Is every claim supported by concrete evidence and clear explanation? (iii) Can a reader outside the immediate project team follow the reasoning without guessing~\cite{zelner2022, apoorv2025}?
+    \item \textbf{Perform a Reverse Outline:} Summarize the main point of each paragraph in a single short phrase in the margin. Reviewing this extracted list immediately exposes redundant paragraphs, abrupt topic jumps, and sections that drift away from the original pre-writing goals~\cite{zelner2022}.
+    \item \textbf{Use Focused Multi-Pass Reading and Read Aloud:} Instead of checking every aspect at once, run separate passes for logic, sentence clarity, and formatting~\cite{jourdan2023}. Reading dense paragraphs aloud quickly reveals overly long sentences, repetitive rhythm, and missing transitions~\cite{apoorv2025}.
+    \item \textbf{Apply Writing-Assistance Tools Critically:} Automated grammar checkers and scientific writing assistants are effective for flagging spelling mistakes, subject--verb mismatches, and overly complex syntax~\cite{jourdan2023}. However, authors should treat every automated suggestion critically to ensure technical nuance and domain terminology remain accurate.
+\end{enumerate}
+
+\subsection{Enhancing Clarity and Conciseness}
+\label{subsec:clarity-conciseness}
+
+Technical reports succeed when readers can extract accurate information with minimal effort. Clarity and brevity are therefore foundational standards: strong technical prose communicates complex engineering concepts plainly rather than relying on ornate vocabulary or unnecessarily dense jargon~\cite{apoorv2025}. During micro-level editing, apply four practical rules:
+
+\begin{itemize}
+    \item \textbf{Eliminate Wordiness and Filler Phrases:} Cut empty introductory clauses and replace verbose phrases with direct equivalents (e.g., replace \textit{``in order to''} with \textit{``to''}, \textit{``due to the fact that''} with \textit{``because''}, and \textit{``a large number of''} with \textit{``many''})~\cite{apoorv2025}.
+    \item \textbf{Prefer Active Voice and Strong Verbs:} Excessive passive voice obscures responsibility and inflates sentence length~\cite{ehrhart2021}. Use active constructions whenever highlighting actions, methods, or findings, and convert weak noun-heavy phrases (nominalizations) back into direct verbs~\cite{ehrhart2021, apoorv2025}.
+    \item \textbf{Keep One Core Idea per Sentence:} Split multi-clause sentences exceeding 25--30 words into two crisp statements so readers can parse cause, effect, and quantitative results cleanly~\cite{apoorv2025}.
+    \item \textbf{Maintain Paragraph Cohesion:} Open each paragraph with a clear topic sentence and connect consecutive sentences using explicit logical transitions (e.g., \textit{``consequently,''} \textit{``in contrast,''} or \textit{``specifically''})~\cite{zelner2022, apoorv2025}.
+\end{itemize}
+
+The following before-and-after examples illustrate how applying these rules sharpens technical prose without losing meaning:
+
+\begin{description}
+    \item[Example 1 (Cutting Wordiness \& Nominalizations):] \hfill \\
+    \textit{Before:} ``In order to achieve an improvement in system latency, an analysis of the caching mechanism was conducted by the team due to the fact that response times were slow.'' (29 words) \\
+    \textit{After:} ``To reduce system latency, we analyzed the caching mechanism because response times were slow.'' (14 words)
+
+    \item[Example 2 (Preferring Active Voice \& Precision):] \hfill \\
+    \textit{Before:} ``It was observed in the experimental results that a significant decrease in error rate was produced by the updated model.'' (20 words) \\
+    \textit{After:} ``The experimental results show that the updated model reduced the error rate by 18\%.'' (14 words)
+\end{description}
+
+\subsection{Standardizing Terminology, Verb Tenses, and Layout}
+\label{subsec:mechanics-layout}
+
+Even logically sound reports lose credibility if terminology shifts mid-document, verb tenses conflict, or visual presentation looks inconsistent. Before finalizing the manuscript, authors should standardize three mechanical dimensions~\cite{ehrhart2021}:
+
+\begin{itemize}
+    \item \textbf{Terminology and Abbreviation Management:} Assign one exact term to each technical concept and use it consistently across all sections---avoid stylistic synonyms that can confuse readers into thinking two different components are being described~\cite{ehrhart2021}. Define every abbreviation at its first appearance in the main body, avoid creating acronyms for terms used fewer than three times, and verify that mathematical symbols and measurement units remain uniform throughout the text and figures~\cite{ehrhart2021}.
+    \item \textbf{Standardized Verb Tenses:} Follow conventional scientific tense usage across report sections~\cite{ehrhart2021}:
+    \begin{itemize}
+        \item Use the \textbf{present tense} for established facts, general background, definitions, and references to elements within the report (e.g., \textit{``Figure~1 illustrates the workflow''}).
+        \item Use the \textbf{past tense} to describe specific methods performed, experiments executed, and results obtained during the project (e.g., \textit{``We evaluated six peer-reviewed articles''}).
+        \item Use the \textbf{present tense or cautious modals} (\textit{``suggests,''} \textit{``may improve''}) when interpreting broader implications or proposing future work.
+    \end{itemize}
+    \item \textbf{Consistent Layout and Final PDF Inspection:} Uniform typography, heading hierarchy, margins, caption placement, and IEEE-compliant references signal professional rigor~\cite{ehrhart2021}. Typesetting collaborative reports in \LaTeX{} with a shared template automates numbering, cross-referencing, and bibliography formatting, reducing manual formatting drift across multiple authors~\cite{ehrhart2021}. Finally, never submit directly from the source editor: always compile and inspect the rendered PDF page by page to catch orphan headings, awkward page breaks, overflowing tables, broken references (e.g., \texttt{[?]}), and inconsistent spacing~\cite{ehrhart2021}.
+\end{itemize}
+
+Applying these revision principles systematically turns a rough first draft into a clear, cohesive technical document. Section~\ref{sec:guidelines} consolidates these practices alongside student workflow habits into an actionable visual checklist for final pre-submission verification.
